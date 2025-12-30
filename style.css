@@ -1,0 +1,89 @@
+body {
+  text-align: center;
+  background-image: url("two-monastera-leaves-black-background.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center ;
+  color: white;
+  image-rendering: pixelated;
+  min-height: 100vh;
+}
+
+#heading-id {
+  line-height: 1.2;
+  font-family: 'Orbitron';
+  color: rgb(255, 255, 255);
+  font-size: 3rem;
+  font-style: italic;
+  text-shadow: 5px 5px 5px rgba(255,255,255,0.5);
+}
+
+label {
+  font-family: 'Orbitron';
+  font-size: 30px;
+  
+}
+
+form {
+  margin-top: 50px;
+  margin-left: 20%;
+  margin-right: 20%;
+  border-radius: 20px;
+  box-shadow: 3px 3px 15px rgba(255,255,255,1);
+  padding: 40px 40px;
+}
+
+.same {
+  font-weight: bold;
+  font-family: 'Rajdhani';
+  color: rgb(255, 255, 255);
+  height: 40px;
+  background-color: black;
+  width: 120px;
+  font-size: 20px;
+  text-align: center;
+  width: 120px;
+  border-style:groove;
+  border-radius: 12px;
+
+}
+
+.same:hover {
+  transition: 0.15s;
+}
+
+#button-id {
+  background-color: orange;
+  width: 130px;
+  height: 40px;
+  border-radius: 10px;
+  font-family: 'Orbitron';
+  margin-top: 40px;
+}
+
+#current-id {
+  transform: scale(1.7);
+  margin-left: 30px;
+  margin-top: 40px;
+}
+
+#button-id:hover {
+  background-color: coral;
+  transition: 0.2s;
+}
+
+#absent-id {
+  transform: scale(1.7);
+  margin-left: 35px;
+}
+
+#total-id ,#commenced-id{
+  margin-bottom: 40px;
+}
+
+#result-id {
+  font-family: 'Orbitron';
+  margin-top: 20px;
+  font-size: 30px;
+  transition: 0.5s;
+}
